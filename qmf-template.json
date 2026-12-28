@@ -1,0 +1,248 @@
+[
+  {
+    "section": "Call Opening",
+    "prompt": "Did the counsellor open the call as per the script - confirmed they were speaking to the student (by name), greeted them and introduced themselves (by name) as calling from the admissions team at Masters' Union University, with energy and enthusiasm?",
+    "weight": 1,
+    "type": "Scoring"
+  },
+  {
+    "section": "Call Opening",
+    "prompt": "Did the counsellor refer to the student's enquiry, state the purpose of the call (to help the student understand MU and check a few basic details) and check it was a good time to talk?",
+    "weight": 1,
+    "type": "Scoring"
+  },
+  {
+    "section": "Verification / Validation",
+    "prompt": "Did the counsellor verify the basics before pitching - the student's current class (Class 12 this year) and stream / subjects?",
+    "weight": 2,
+    "type": "Scoring"
+  },
+  {
+    "section": "Verification / Validation",
+    "prompt": "Did the counsellor confirm the preferred programme or suggest a relevant one (e.g., TBM, PSM, F&E, DSAI) and explain it in one line matched to what the student said?",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Eligibility",
+    "prompt": "Did the counsellor check the student's eligibility - Class 12 status and the Class 10 and Class 12 percentages - before moving ahead?",
+    "weight": 2,
+    "type": "Scoring"
+  },
+  {
+    "section": "Eligibility",
+    "prompt": "Did the counsellor state the eligibility criteria correctly - minimum 60% in both Class 10 and Class 12, any recognised board, any subject combination (no stream restriction)?",
+    "weight": 2,
+    "type": "Scoring"
+  },
+  {
+    "section": "Probing",
+    "prompt": "Did the counsellor ask at least 3 open-ended questions on the student's career aspirations - e.g., which courses they are considering, what they hope to do after college, what excites them about MU?",
+    "weight": 4,
+    "type": "Scoring"
+  },
+  {
+    "section": "Probing",
+    "prompt": "Did the counsellor find out where the student heard about MU and what their idea of MU is?",
+    "weight": 4,
+    "type": "Scoring"
+  },
+  {
+    "section": "Dip check",
+    "prompt": "Did the counsellor do thorough need analysis - build rapport and understand the student first, before telling them about MU?",
+    "weight": 4,
+    "type": "Scoring"
+  },
+  {
+    "section": "Dip check",
+    "prompt": "Did the counsellor establish the two way communication to understand the aspirant's opinion? (need to ask open ended questions)",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Branding",
+    "prompt": "Did the counsellor introduce Masters' Union as an industry-led university built on 'Learn by Doing' (mandatory), along with who and where we are - founded in 2020 by Pratham Mittal; campus in DLF Cyberpark, Gurugram, with 600+ companies nearby?",
+    "weight": 2,
+    "type": "Scoring"
+  },
+  {
+    "section": "USP",
+    "prompt": "Did the counsellor inform about the placement record or entrepreneurial development (based on ask) - UG PPOs average ₹20 LPA, highest ₹52 LPA (audited by B2K Analytics); ~60% opt for placements, ~25% choose entrepreneurship - without guaranteeing a placement?",
+    "weight": 8,
+    "type": "Scoring"
+  },
+  {
+    "section": "USP",
+    "prompt": "Did the counsellor share at least 3 real student achievements - e.g., Shark Tank India (7+ student startups, such as Meta Fashion and MemoTag), Dropshipping Challenge (₹1 Cr+ revenue in first semester), Year-1 internships?",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "USP",
+    "prompt": "Did the counsellor explain the industry-linked internship model - internships from Year 1 with companies such as IndiGo, Chaayos, Epigamia, EY, PwC; live projects, industry visits, career coaches (DSAI is built with PwC and Ola Krutrim)?",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "USP",
+    "prompt": "Did the counsellor inform about the startup ecosystem - incubator (~15 UG startups), in-house Shark Tank-style funding, MU Ventures (₹100 Cr fund), 10,000+ mentor pool?",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "USP",
+    "prompt": "Did the counsellor inform about faculty, industry mentors and international faculty - ~70% of teaching led by founders / CXOs (Microsoft, Meta, Razorpay, McKinsey), plus professors from Harvard and Oxford?",
+    "weight": -3,
+    "type": "Fatal"
+  },
+  {
+    "section": "USP",
+    "prompt": "Did the counsellor explain the In-Class and Out-Class model for the programme - e.g., Dropshipping Challenge (Year 1), Creator and Local Consulting Challenges (Year 2), F&E / DSAI challenges where relevant?",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "USP",
+    "prompt": "Did the counsellor inform about international exposure - Global Immersion Programme (Japan, Singapore, USA); DSAI Global 3+1 track with final year at Illinois Tech (whenever applicable); a comparable experience abroad can cost ₹2-3 Cr?",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "USP",
+    "prompt": "Did the counsellor connect the pitch to what the student said (their own words, goals and programme) and avoid reading out the brochure?",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Admission procedure",
+    "prompt": "Did the counsellor explain the complete admission process - application + video essay, then MU-SAT (45 questions, no negative marking), then business simulation + one-to-one interview - and that there are three selective rounds (~10% overall selection rate)?",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Admission procedure",
+    "prompt": "Did the counsellor explain scholarships correctly - linked to the MU-SAT score (35/45 and above) - without promising or guaranteeing one? (All relevant)",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Next step (CTA)",
+    "prompt": "Did the counsellor make the application ask only after the student shared why MU could fit - using the student's own words - and offer to complete it together on the call (staying on the line, checking email and marksheets are handy, sending the link on WhatsApp)?",
+    "weight": 4,
+    "type": "Scoring"
+  },
+  {
+    "section": "Next step (CTA)",
+    "prompt": "If the student hesitated on the fee or needed time, did the counsellor follow the script - asked what would help them decide, offered to start the application (free, details saved), offered a parent call, sent details to student and parents on WhatsApp, or agreed a new date and time - without pressure or guilt? (NA if application completed on the call)",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Next step (CTA)",
+    "prompt": "Did the counsellor give honest reasons to apply early - each round is eliminatory, earlier rounds have more room, an offer before boards lets the student prepare calmly - without invented urgency?",
+    "weight": 2,
+    "type": "Scoring"
+  },
+  {
+    "section": "Next step (CTA)",
+    "prompt": "Did the counsellor capture the convenient time of the aspirant, confirm availability for follow-up and agree a specific date and time before ending the call (offering a parent / guardian call where parents are involved)?",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Fee Structure",
+    "prompt": "Did the counsellor state the application fee correctly (₹1,000 School of Business; ₹750 School of Engineering & Technology) and not lead with the fee? Programme, hostel and other one-time charges to be shared accurately (If asked)",
+    "weight": 4,
+    "type": "Scoring"
+  },
+  {
+    "section": "Scenario handling",
+    "prompt": "As per the Call Scenario selected, did the counsellor handle the call as per the handbook? FOLLOW-UP: opened positively (% of application filled), asked what got in the way without guilt, solved it, then completed the application or agreed a new date. NOT INTERESTED: respected the decision, asked the reason only if comfortable, no counter-pitch / scholarship mention / re-asking, closed warmly. NOT ELIGIBLE: Class 9-11 nurtured (U18.club, events, Open House) with no application ask; below 60% declined politely and clearly with no exception hinted; outside eligible years explained kindly. (NA for a Fresh call)",
+    "weight": 4,
+    "type": "Scoring"
+  },
+  {
+    "section": "Communication",
+    "prompt": "Counsellor does not have any MTI, mispronunciation of any words due to which it might impact the understanding of the aspirant.",
+    "weight": 6,
+    "type": "Scoring"
+  },
+  {
+    "section": "Communication",
+    "prompt": "Did the counsellor actively listen to the aspirant on the call - listened more than spoke and used the student's name? Active listening.",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Communication",
+    "prompt": "Clarity of verbal communication.",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Communication",
+    "prompt": "Counsellor gave rebuttals as and when required, as per the script - understood the reason, then offered the right solution (fix the form issue on the call or the same day; parent call with fee / scholarship / loan details on WhatsApp; campus tour, online counselling or faculty call; a date after exams). No counter-pitch or re-asking after a clear 'not interested'. (Supporting document required)",
+    "weight": -10,
+    "type": "Fatal"
+  },
+  {
+    "section": "Communication",
+    "prompt": "Counsellor did not use any \"Jargon\" which aspirant could not understand and which is for internal purpose only.",
+    "weight": -5,
+    "type": "Fatal"
+  },
+  {
+    "section": "Communication",
+    "prompt": "Counsellor did not use any authoritative/commanding tone throughout the conversation.",
+    "weight": -4,
+    "type": "Fatal"
+  },
+  {
+    "section": "Soft skills",
+    "prompt": "Counsellor used professional tone throughout during the conversation (Need to avoid slangs)",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Soft skills",
+    "prompt": "Courtesy, Empathy, Assurance and appreciation whenever required on the call.",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Telephone etiquettes",
+    "prompt": "Counsellor followed telephone etiquettes (Used mute, and hold whenever is required) - Proper hold procedure should be followed.",
+    "weight": 3,
+    "type": "Scoring"
+  },
+  {
+    "section": "Telephone etiquettes",
+    "prompt": "Should not have unexplained dead air for more than 30 Sec. ",
+    "weight": 2,
+    "type": "Scoring"
+  },
+  {
+    "section": "Documentation / Call closing",
+    "prompt": "Counsellor selected the correct outcome / lead stage and sub stage as per the conversation (Paid App, App Start, Follow-up scheduled, Not Interested - Dead, Not Eligible: Future Cohort, Not Eligible: Academic).",
+    "weight": -5,
+    "type": "Fatal"
+  },
+  {
+    "section": "Documentation / Call closing",
+    "prompt": "Counsellor recorded descriptive, relevant case notes (as per the standard template) - class / stream, programme interest, parent name and involvement, follow-up date / time and reason, and the reason if not interested / not eligible.",
+    "weight": -5,
+    "type": "Fatal"
+  },
+  {
+    "section": "Documentation / Call closing",
+    "prompt": "Did the counsellor send the WhatsApp summary (next steps, plus fee / scholarship / loan or event details where relevant) to the student and parent within a few minutes of the call? (Verify from CRM / WhatsApp log)",
+    "weight": 2,
+    "type": "Scoring"
+  },
+  {
+    "section": "Documentation / Call closing",
+    "prompt": "Did the counsellor close the call as per the script - summarised one clear next step, thanked the student and ended warmly?",
+    "weight": 1,
+    "type": "Scoring"
+  }
+]
