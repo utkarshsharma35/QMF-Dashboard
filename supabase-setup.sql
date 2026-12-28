@@ -8,7 +8,7 @@ create table if not exists public.qmf_audits (
   call_reference text,
   call_scenario text,
   date_of_call date,
-  score_percent numeric(6,2) not null check (score_percent >= 0 and score_percent <= 100),
+  score_percent numeric(6,2) not null check (score_percent >= -100 and score_percent <= 100),
   ztp_breach boolean not null default false,
   ztp_checks jsonb,
   audit_answers jsonb,
@@ -28,6 +28,10 @@ alter table public.qmf_audits add column if not exists ztp_checks jsonb;
 alter table public.qmf_audits add column if not exists audit_answers jsonb;
 alter table public.qmf_audits add column if not exists voice_of_customer text;
 alter table public.qmf_audits add column if not exists areas_of_improvement text;
+-- The QMF's fatal deductions can produce a negative score.
+alter table public.qmf_audits drop constraint if exists qmf_audits_score_percent_check;
+alter table public.qmf_audits add constraint qmf_audits_score_percent_check
+  check (score_percent >= -100 and score_percent <= 100);
 
 create table if not exists public.qmf_directory (
   counsellor text primary key,
@@ -76,7 +80,7 @@ insert into public.qmf_directory (counsellor, team_lead, status) values
 ('Sahil Singh','Navdeep','Active'),
 ('Ritvik Bhandari','Gazala','Active'),
 ('Sristi Sahai','Krishna','Active')
-on conflict (counsellor) do update set team_lead=excluded.team_lead, status=excluded.status;
+on conflict (counsellor) do nothing;
 
 alter table public.qmf_audits enable row level security;
 
@@ -91,3 +95,4 @@ create policy "Signed-in team can add audits"
 grant usage on schema public to authenticated;
 grant select, insert on public.qmf_audits to authenticated;
 grant usage, select on sequence public.qmf_audits_id_seq to authenticated;
+notify pgrst, 'reload schema';

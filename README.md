@@ -7,6 +7,10 @@ The dashboard supports two audit workflows:
 
 Both workflows save to the shared Supabase database and feed the same dashboard, filters, date grid and audit register. Counsellor-to-team-lead assignments are stored in the private-to-authenticated-users `qmf_directory` table; the roster is not shown in the dashboard UI.
 
+## Download audits
+
+The audit register offers a PDF and CSV download for each completed audit. **Export filtered CSV** downloads all audits matching the current filters and search. New in-app audits and new workbook uploads retain their detailed QMF responses. Older uploads may contain only the summary fields that were originally saved, so their exports can lack detailed responses.
+
 ## Downloadable quick reference
 
 The dashboard includes a table with counsellor, team lead, YTD audit count and average score, MTD audit count and average score, and the previous month's count and average. **Download Excel** exports the displayed rows to an `.xlsx` file. The month filter sets the reporting month. With **All months** selected, the current month is used. For the current month, YTD and MTD include audits through today. For a past month, they include audits through its last day. The previous month is always a full calendar month. Team lead and counsellor filters also apply to the table and export. Averages are blank in Excel when there are no audits.
@@ -17,14 +21,14 @@ The dashboard includes a table with counsellor, team lead, YTD audit count and a
 2. In the GitHub Pages repository, replace/add all four files from this folder at the published site root: `index.html`, `app.js`, `qmf-template.json`, and `supabase-setup.sql`.
 3. Commit the changes and hard-refresh the site after the Pages deployment completes.
 
-`qmf-template.json` must remain beside `index.html` and `app.js`. It contains the prompts, section names, weights and parameter types extracted from the QMF form.
+The QMF checklist is embedded in `app.js`. `qmf-template.json` is also included as a reference copy of its prompts, section names, weights and parameter types.
 
 ## QMF scoring
 
 - Scoring parameter: Yes or NA earns its positive weight; No earns zero.
 - Fatal parameter: Yes or NA adds the absolute weight; No subtracts the absolute weight.
 - Maximum possible points are the sum of absolute QMF weights. Final percentage is points divided by that maximum.
-- A ZTP breach overrides the final score to 0.
+- A ZTP breach overrides the final score to 0. Any non-scoring ZTP check marked No automatically sets the breach selection to Yes. When all such checks are corrected, the selection returns to the auditor's previous choice. Workbook uploads apply the same rule.
 
 The directory assignment is used for all existing and new audits. For a counsellor not in the directory, uploaded QMFs fall back to the workbook auditor field; in-app audits require a directory match for the assigned team lead.
 
