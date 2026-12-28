@@ -9,7 +9,9 @@ Both workflows save to the shared Supabase database and feed the same dashboard,
 
 ## Download audits
 
-The audit register offers a PDF and CSV download for each completed audit. **Export filtered CSV** downloads all audits matching the current filters and search. New in-app audits and new workbook uploads retain their detailed QMF responses. Older uploads may contain only the summary fields that were originally saved, so their exports can lack detailed responses.
+The audit register offers a PDF and CSV download for each completed audit. **Export filtered CSV** downloads all audits matching the current filters and search, with one QMF scorecard block per audit. Both formats follow the supplied workbook's metadata, score summary, six-column parameter table, ZTP checks and notes. The PDF includes table borders, colour and page headings. CSV preserves the cell values and row order, but cannot store visual styling. New in-app audits and new workbook uploads retain their detailed QMF responses. Older uploads may contain only the summary fields that were originally saved, so their exports can lack detailed responses.
+
+Missing required answers are highlighted when saving. The form keeps the selections already made, including when the database rejects a save. A new audit starts only after the current form is closed or saved.
 
 ## Downloadable quick reference
 
@@ -17,8 +19,8 @@ The dashboard includes a table with counsellor, team lead, YTD audit count and a
 
 ## Update an existing Supabase project
 
-1. In Supabase **SQL Editor**, run the updated `supabase-setup.sql`. It safely adds the in-app answer, call-date and ZTP columns, creates/seeds the counsellor directory, and refreshes the active counsellor-to-L1 assignments.
-2. In the GitHub Pages repository, replace/add all four files from this folder at the published site root: `index.html`, `app.js`, `qmf-template.json`, and `supabase-setup.sql`.
+1. In Supabase **SQL Editor**, run the updated `supabase-setup.sql`. It adds the auditor field and other audit columns, creates/seeds the counsellor directory, and preserves existing directory assignments.
+2. In the GitHub Pages repository, replace/add `index.html`, `app.js`, `reports.js`, `qmf-template.json`, and `supabase-setup.sql` at the published site root.
 3. Commit the changes and hard-refresh the site after the Pages deployment completes.
 
 The QMF checklist is embedded in `app.js`. `qmf-template.json` is also included as a reference copy of its prompts, section names, weights and parameter types.

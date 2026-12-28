@@ -7,6 +7,7 @@ create table if not exists public.qmf_audits (
   audit_date date not null,
   call_reference text,
   call_scenario text,
+  auditor_name text,
   date_of_call date,
   score_percent numeric(6,2) not null check (score_percent >= -100 and score_percent <= 100),
   ztp_breach boolean not null default false,
@@ -23,6 +24,7 @@ create table if not exists public.qmf_audits (
 -- for audits created directly in the browser; uploaded workbooks may leave
 -- the detailed answers empty.
 alter table public.qmf_audits add column if not exists date_of_call date;
+alter table public.qmf_audits add column if not exists auditor_name text;
 alter table public.qmf_audits add column if not exists ztp_breach boolean not null default false;
 alter table public.qmf_audits add column if not exists ztp_checks jsonb;
 alter table public.qmf_audits add column if not exists audit_answers jsonb;
